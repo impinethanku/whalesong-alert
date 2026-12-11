@@ -1,5 +1,7 @@
 # Whalesong Alert
 
+> **This project moved to [Speak to Me for Orca](https://github.com/impinethanku/speak-to-me).** New versions are released there, and it can be installed from Orca's plugin list. This repository stays as it is.
+
 I wanted to keep working away from my desk while still hearing what my Orca agents were saying through my headphones. [Whalesong](https://github.com/adamski93/whalesong-for-orca) was a great starting point, so I extended it to support background playback, notifications across multiple chats, and offline speech on Windows.
 
 Based on Whalesong by Adam Sadler.
